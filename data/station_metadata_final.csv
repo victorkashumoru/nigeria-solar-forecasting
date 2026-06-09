@@ -1,0 +1,73 @@
+station_id,name,lat,lon,climate_zone,geo_zone
+LAG,Lagos,6.58,3.33,Coastal,SW
+ABK,Abeokuta,7.15,3.35,Coastal,SW
+AKR,Akure,7.25,5.19,Forest,SW
+IBD,Ibadan,7.43,3.9,Forest,SW
+OSG,Oshogbo,7.77,4.55,Forest,SW
+ADO,Ado-Ekiti,7.63,5.22,Forest,SW
+PHC,Port Harcourt,4.85,7,Coastal,SS
+YEN,Yenagoa,4.93,6.27,Coastal,SS
+WAR,Warri,5.52,5.75,Coastal,SS
+BEN,Benin City,6.34,5.62,Forest,SS
+CAL,Calabar,4.95,8.33,Coastal,SS
+UYO,Uyo,5.05,7.93,Coastal,SS
+AWK,Awka,6.21,7.07,Forest,SE
+OWR,Owerri,5.48,7.03,Forest,SE
+UMU,Umuahia,5.53,7.48,Forest,SE
+ENU,Enugu,6.45,7.5,Guinea Savanna,SE
+ABA,Abakaliki,6.33,8.11,Guinea Savanna,SE
+LOK,Lokoja,7.8,6.74,Guinea Savanna,NC
+ILR,Ilorin,8.5,4.55,Guinea Savanna,NC
+MIN,Minna,9.61,6.56,Guinea Savanna,NC
+MAK,Makurdi,7.73,8.52,Guinea Savanna,NC
+JOS,Jos,9.92,8.89,Guinea Savanna,NC
+LAF,Lafia,8.49,8.52,Guinea Savanna,NC
+ABJ,Abuja,9.07,7.4,Guinea Savanna,NC
+KAD,Kaduna,10.52,7.44,Guinea Savanna,NW
+KAN,Kano,12,8.52,Sahel,NW
+KAT,Katsina,12.99,7.6,Sahel,NW
+SOK,Sokoto,13.07,5.24,Sahel,NW
+BIR,Birnin Kebbi,12.46,4.2,Sahel,NW
+GUS,Gusau,12.17,6.66,Sahel,NW
+DUT,Dutse,11.75,9.34,Sahel,NW
+SHA,Hadejia,12.45,10.04,Sahel,NW
+MAI,Maiduguri,11.85,13.16,Sahel,NE
+DAM,Damaturu,11.75,11.97,Sahel,NE
+SNG,Nguru,12.88,10.45,Sahel,NE
+SGA,Gashua,12.87,11.04,Sahel,NE
+GOM,Gombe,10.29,11.17,Guinea Savanna,NE
+YOL,Yola,9.23,12.47,Guinea Savanna,NE
+BAU,Bauchi,10.31,9.84,Guinea Savanna,NE
+JAL,Jalingo,8.9,11.37,Guinea Savanna,NE
+G003,Grid_4.5_6.5,4.5,6.5,Coastal,SS
+G010,Grid_6.0_5.0,6,5,Forest,SS
+G011,Grid_6.0_6.5,6,6.5,Forest,SE
+G012,Grid_6.0_8.0,6,8,Guinea Savanna,SE
+G017,Grid_7.5_3.5,7.5,3.5,Coastal,SW
+G018,Grid_7.5_5.0,7.5,5,Forest,SW
+G019,Grid_7.5_6.5,7.5,6.5,Guinea Savanna,NC
+G020,Grid_7.5_8.0,7.5,8,Guinea Savanna,NC
+G021,Grid_7.5_9.5,7.5,9.5,Guinea Savanna,NC
+G022,Grid_7.5_11.0,7.5,11,Guinea Savanna,NE
+G025,Grid_9.0_3.5,9,3.5,Guinea Savanna,NC
+G026,Grid_9.0_5.0,9,5,Guinea Savanna,NC
+G027,Grid_9.0_6.5,9,6.5,Guinea Savanna,NC
+G028,Grid_9.0_8.0,9,8,Guinea Savanna,NC
+G029,Grid_9.0_9.5,9,9.5,Guinea Savanna,NC
+G030,Grid_9.0_11.0,9,11,Guinea Savanna,NE
+G031,Grid_9.0_12.5,9,12.5,Guinea Savanna,NE
+G034,Grid_10.5_5.0,10.5,5,Guinea Savanna,NC
+G035,Grid_10.5_6.5,10.5,6.5,Guinea Savanna,NC
+G036,Grid_10.5_8.0,10.5,8,Guinea Savanna,NW
+G037,Grid_10.5_9.5,10.5,9.5,Guinea Savanna,NE
+G038,Grid_10.5_11.0,10.5,11,Guinea Savanna,NE
+G039,Grid_10.5_12.5,10.5,12.5,Guinea Savanna,NE
+G042,Grid_12.0_5.0,12,5,Sahel,NW
+G043,Grid_12.0_6.5,12,6.5,Sahel,NW
+G044,Grid_12.0_8.0,12,8,Sahel,NW
+G045,Grid_12.0_9.5,12,9.5,Sahel,NW
+G046,Grid_12.0_11.0,12,11,Sahel,NE
+G047,Grid_12.0_12.5,12,12.5,Sahel,NE
+G048,Grid_12.0_14.0,12,14,Sahel,NE
+G050,Grid_13.5_5.0,13.5,5,Sahel,NW
+G051,Grid_13.5_6.5,13.5,6.5,Sahel,NW
