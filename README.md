@@ -1,7 +1,6 @@
 # Nigeria Solar Radiation Forecasting – Full Analysis
 
-**Authors:** [Your Name]  
-**Based on:** Furiati et al. (2026), *Ecological Informatics*  
+**Authors:** Victor O. Kash-Umoru  
 **Data:** NASA POWER (1984–2022, monthly)  
 **Locations:** 72 points (37 NIMET stations + 32 grid points + 3 supplementary Sahel points)
 
