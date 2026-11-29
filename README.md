@@ -22,5 +22,3 @@ Two cross‑validation methods are evaluated: **Fixed Start** (expanding window)
 - **CatBoost** performed well in the Sahel but had higher errors in southern zones.
 - The Rolling Window method was computationally twice as fast while producing statistically equivalent errors (Wilcoxon test, p > 0.05).
 - Spatial MAE maps show lowest errors in the Guinea Savanna (central belt) and highest in the Sahel (north) due to greater solar variability.
-
-## Repository Structure
